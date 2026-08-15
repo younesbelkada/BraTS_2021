@@ -1,3 +1,5 @@
+
+
 # BraTS_2021
 
 Our implementation of the BraTS 2021 challenge.
@@ -27,7 +29,7 @@ The RSNA-ASNR-MICCAI BraTS 2021 challenge utilizes multi-institutional pre-opera
 ├── agents                          # network agents
 │   ├── baseline.py                     # defines model,dataloader, loss, optimizer...
 ├── config 
-│   ├── name.yaml                   # parameters for runx experiment
+│   ├── example_exp_0.json          # example configuration file
 ├── graphs 
 │   ├── models                      # actual model codes used in agents
 │       ├── baseline.py
